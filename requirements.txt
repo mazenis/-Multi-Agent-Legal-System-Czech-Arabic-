@@ -1,0 +1,11 @@
+# requirements.txt
+# Python dependencies for Czech Law AI Legal Agent
+fastapi
+uvicorn
+pydantic
+openai
+langchain
+# Add more as needed for Czech NLP and legal data
+openai
+
+python-multipart
